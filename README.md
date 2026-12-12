@@ -1,4 +1,4 @@
-# <img src="https://github.com/user-attachments/assets/756973f7-68da-4427-8ecc-d8f2b9cf1ce5" width="34" height="34" alt="Seedquence Logo" /> Seedquence – Privacy Policy
+# <img src="https://github.com/user-attachments/assets/756973f7-68da-4427-8ecc-d8f2b9cf1ce5" width="12" height="12" alt="Seedquence Logo" /> Seedquence – Privacy Policy
 
 Official privacy policy repository for **Seedquence**, an iOS plant-growing game.
 
